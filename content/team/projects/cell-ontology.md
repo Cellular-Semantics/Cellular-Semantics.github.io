@@ -38,6 +38,12 @@ Adding terms — and links from CL classes to the cell types defined in transcri
 
 Building explicit links from Cell Ontology terms to the transcriptomically defined cell types in these atlases — so that a CL term connects users directly to the reference data, markers and evidence that define it.
 
+## Agentic curation, in production
+
+Cell Ontology curation is no longer purely manual. [CLARA](/team/projects/agentic-workflows/), our evidence-grounded curation agent, now contributes a substantial share of merged editorial work — 27 of the 77 pull requests merged for the 13 November 2026 release — with every change validated against the references cited on the term and reviewed by a human curator before merging.
+
+This matters because reference atlases are growing faster than manual curation can follow. Scaling the ontology without scaling the number of curators means making each assertion cheap to produce *and* cheap to check.
+
 ## Related work
 
 - [Single Cell Knowledge Graph](/team/projects/single-cell-knowledge-graph/) — surfaces markers and evidence, and highlights gaps in CL that new data can fill.

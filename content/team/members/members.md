@@ -4,7 +4,7 @@ slug: "members"
 description: "Cellular Semantics team members"
 summary: ""
 date: 2023-09-07
-lastmod: 2026-07-07
+lastmod: 2026-12-02
 draft: false
 weight: 810
 toc: true
@@ -24,6 +24,14 @@ David is a biologist by background — working in developmental genetics researc
 ### Uğur Bayındır — Semantic Web Developer
 
 Uğur develops, maintains and optimises the technical frameworks that drive our ontologies and tools, ensuring they remain accessible, scalable and interoperable for a diverse user base.
+
+### Courtney Townend — Ontology Curator
+
+Courtney joined the team in September 2026. She works on Cell Ontology curation for brain and atlas cell types, generating evidence-backed atlas reports and extending the ontology from them, and brings a coding and machine-learning background to the agentic workflows the curation now runs on.
+
+### Maria Keays — Senior Software Developer
+
+Maria works on data pipelines and curation infrastructure supporting Cell Ontology extension and atlas annotation, in partnership with Courtney on atlas report generation and review.
 
 ## We're hiring
 

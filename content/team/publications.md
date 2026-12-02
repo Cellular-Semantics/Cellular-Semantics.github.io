@@ -3,7 +3,7 @@ title: "Publications"
 description: "Selected and recent publications from David Osumi-Sutherland and the Cellular Semantics team."
 summary: ""
 date: 2026-07-07
-lastmod: 2026-07-07
+lastmod: 2026-12-02
 draft: false
 weight: 950
 toc: true
@@ -18,6 +18,7 @@ Selected and recent publications. For the complete and continuously updated list
 
 ## 2026
 
+- **A trustworthy semantic knowledge network linking data-driven cell phenotypes to diseases and drugs.** *Preprint.* [doi:10.64898/2026.10.30.763199](https://doi.org/10.64898/2026.10.30.763199)
 - **The Cell Ontology in the age of single-cell omics.** *Scientific Data.* [doi:10.1038/s41597-026-07173-8](https://doi.org/10.1038/s41597-026-07173-8)
 - **A general strategy for generating expert-guided, simplified views of ontologies.** *Scientific Data.* [doi:10.1038/s41597-025-06383-w](https://doi.org/10.1038/s41597-025-06383-w)
 - **A layered standards framework for integrating single-cell and spatial omics data into brain cell atlases.** [doi:10.64898/2026.04.30.722039](https://doi.org/10.64898/2026.04.30.722039)

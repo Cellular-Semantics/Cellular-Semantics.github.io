@@ -17,6 +17,16 @@ seo:
 
 We build **agentic AI workflows** that put semantic technologies and large language models to work on real single-cell problems. A common thread runs through all of them: every claim is grounded in verifiable evidence — ontology identifiers, atlas metadata, or verbatim quotes from the literature — with validation steps that catch and correct hallucination.
 
+## CLARA
+
+**CL Accuracy Reference Agent** — the agentic curation pipeline that now does a substantial share of day-to-day editing on the [Cell Ontology](/team/projects/cell-ontology/). CLARA drafts new term requests, fills out textual definitions, fixes logical definitions and carries out structural refactors, then routes every change through standard ontology QC and human review before it can merge.
+
+What makes it usable on a production ontology is the evidence check: CLARA validates assertions on a term against the references cited on that term, rather than against the model's own priors. An assertion a cited source does not support does not get through. The agent changes the throughput, not the standard.
+
+In the Cell Ontology release of 13 November 2026, the `ai4c-agent` account authored **27 of 77 merged pull requests** — including new term requests, logical definition fixes and a refactor of the interneuron class hierarchy that untangled a long-standing conceptual conflation.
+
+**Status:** In production on the Cell Ontology, in active development. [GitHub](https://github.com/Cellular-Semantics)
+
 ## ask-census
 
 Query the [CELLxGENE Census](https://cellxgene.cziscience.com/) in plain English and have an AI coding agent do the rest. Describe the cells you want — for example "female T cells in lung tissue" or "expression of TP53 in lung fibroblasts" — and the agent resolves your terms to ontology identifiers (Cell Ontology, Uberon, MONDO, developmental stage), expands them via Ubergraph to include all relevant subtypes so you capture indirectly annotated content, resolves gene symbols to Ensembl IDs, and then either generates reviewable query code or fetches the data slice directly. It runs pre-flight cell counts, automatically relaxes over-restrictive filters that return no cells, and can enrich a retrieved slice with author-level annotations from the CL Knowledge Base.
