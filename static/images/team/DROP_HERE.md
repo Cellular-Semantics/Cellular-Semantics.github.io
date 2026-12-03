@@ -1,32 +1,37 @@
-# Team images
+# Team photos
 
-## Present (extracted from "Website Copy 2025.docx", 2026-12-02)
+Headshots are served from `/images/team/<name>.jpg` and displayed on
+`content/team/members/members.md`.
 
-Centre-cropped square, 400×400 JPEG:
+## Present
 
-- `alida.jpg`    — Alida Avola (former)      ⚠️ identity inferred, unconfirmed
-- `jasmine.jpg`  — Jasmine Belfiore (former) ⚠️ identity inferred, unconfirmed
-- `caroline.jpg` — Caroline Eastwood (former)⚠️ identity inferred, unconfirmed
-- `huseyin.jpg`  — Huseyin Kir (former)      ⚠️ identity inferred, unconfirmed
-- `ugur.jpg`     — Uğur Bayındır (current)   ⚠️ identity inferred, unconfirmed
+Extracted from `website Copy 2025.docx`, centre-cropped to 400x400 JPEG.
 
-The source docx anchors each floating image in the *previous* person's
-paragraph, so the name-to-face mapping is positional inference.
-**Confirm before any of these are displayed on the site.**
+| File | Assumed to be | Displayed |
+| --- | --- | --- |
+| `ugur.jpg` | Uğur Bayındır | yes (current member) |
+| `huseyin.jpg` | Huseyin Kir | yes (former member) |
+| `caroline.jpg` | Caroline Eastwood | yes (former member) |
+| `jasmine.jpg` | Jasmine Belfiore | yes (former member) |
+| `alida.jpg` | Alida Avola | yes (former member) |
+
+> **Identities are inferred, not confirmed.** The docx anchors each floating
+> image in the *previous* person's paragraph; the mapping above follows that
+> pattern consistently but has not been verified against a known photo of
+> anyone. Check each face before this goes to `main`.
 
 ## Still needed
 
-- `david.jpg`    — not on the Sanger profile page; to be supplied
-- `courtney.jpg` — no Sanger profile page exists; ask Courtney for a headshot
-- `maria.jpg`    — not on the Sanger profile page; ask Maria for a headshot
+- `david.jpg` — David Osumi-Sutherland
+- `courtney.jpg` — Courtney Townend
+- `maria.jpg` — Maria Keays
+- Andrea Domínguez Rivera (former member) — no photo in the docx
 
-## Logo
+Drop a square-ish JPEG in here at roughly 400x400 and add the matching
+`<img src="/images/team/<name>.jpg" …>` block in `members.md`, copying the
+pattern used for Uğur.
 
-- Save to: `static/images/logo.png` (transparent-background PNG or SVG ideal)
-- Still missing. The favicon and `assets/cover.png` are both stock Doks, so
-  social shares of the site currently show theme boilerplate.
+## Also outstanding
 
-## Note
-
-Nothing here is displayed yet — the team page is plain markdown with no image
-markup. Showing these needs a photo-grid layout (deferred).
+- `static/images/logo.png` — referenced by the theme, not present.
+- `assets/cover.png` is still the stock Doks cover image.

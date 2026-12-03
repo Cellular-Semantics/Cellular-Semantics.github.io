@@ -4,13 +4,13 @@ slug: "funding"
 description: "Funders and grants supporting the Cellular Semantics team's work."
 summary: ""
 date: 2026-07-07
-lastmod: 2026-07-07
+lastmod: 2026-12-03
 draft: false
 weight: 960
 toc: true
 seo:
   title: ""
-  description: "The Cellular Semantics team's work is supported by the Wellcome Trust, the Chan Zuckerberg Initiative, the NIH BRAIN Initiative (HMBA/BICAN) and Schmidt Futures."
+  description: "The Cellular Semantics team's work is supported by the Wellcome Trust, the Open Source for Science Fund, the Chan Zuckerberg Initiative, the NIH BRAIN Initiative (HMBA/BICAN) and Schmidt Futures."
   canonical: ""
   noindex: false
 ---
@@ -22,6 +22,12 @@ We gratefully acknowledge the funders who make our work possible.
 The team is core-funded by the Wellcome Trust through the Wellcome Sanger Institute:
 
 > This research was funded in whole, or in part, by the Wellcome Trust [Grant number 220540/Z/20/A]. For the purpose of Open Access, the author has applied a CC BY public copyright licence to any Author Accepted Manuscript version arising from this submission.
+
+## Open Source for Science Fund
+
+[**Uberon: Powering the Anatomical Renaissance**](https://os4science.org/grant/uberon-powering-the-anatomical-renaissance/) — a 2026 award under the fund's *Foundational Libraries and Ecosystem Initiatives* track, supporting a trusted, human-governed agentic curation system for [Uberon](/team/projects/uberon/) and the [Cell Ontology](/team/projects/cell-ontology/), and linking anatomy to evidence-backed cell context and molecularly informed atlases.
+
+Led by Melissa Haendel (University of North Carolina at Chapel Hill), with Jim Balhoff (UNC Chapel Hill), Chris Mungall (Lawrence Berkeley National Laboratory) and David Osumi-Sutherland (Wellcome Sanger Institute) as co-leads. The [Open Source for Science Fund](https://os4science.org/) is a Renaissance Philanthropy initiative pooling philanthropic, public and industry funding for maintainers of research software. See the [announcement](/blog/os4science-uberon-grant/).
 
 ## Chan Zuckerberg Initiative (CZI)
 
