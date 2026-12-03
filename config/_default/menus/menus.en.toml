@@ -49,6 +49,11 @@
   weight = 40
 
 [[main]]
+  name = "News"
+  url = "/blog/"
+  weight = 45
+
+[[main]]
   name = "Workshop"
   url = "https://cellular-semantics.github.io/ICBO_2026_workshop/"
   weight = 50

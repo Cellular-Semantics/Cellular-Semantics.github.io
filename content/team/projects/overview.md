@@ -4,7 +4,7 @@ slug: "overview"
 description: "Ontologies, taxonomies, standards, tools and agentic AI workflows from the Cellular Semantics team."
 summary: ""
 date: 2023-09-07
-lastmod: 2026-07-07
+lastmod: 2026-12-03
 draft: false
 weight: 800
 toc: true
@@ -23,6 +23,7 @@ Our work spans open community standards, data-driven taxonomies, and a growing s
 
 - [**Cell Ontology (CL)**](/team/projects/cell-ontology/) — our flagship product: the community standard vocabulary of cell types, used across single-cell and spatial atlases.
 - [**Uberon**](/team/projects/uberon/) — the cross-species anatomy ontology, to which we are major contributors.
+- [**Brain atlas ontologies**](/team/projects/brain-atlas-ontologies/) — the Allen Institute brain atlas parcellations (MBA, DMBA, HBA, DHBA, PBA) as OBO ontologies mapped to Uberon, plus HOMBA, which harmonises mammalian brain anatomy across them.
 
 ## Taxonomies
 

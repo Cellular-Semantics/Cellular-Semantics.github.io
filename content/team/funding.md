@@ -4,13 +4,13 @@ slug: "funding"
 description: "Funders and grants supporting the Cellular Semantics team's work."
 summary: ""
 date: 2026-07-07
-lastmod: 2026-07-07
+lastmod: 2026-12-03
 draft: false
 weight: 960
 toc: true
 seo:
   title: ""
-  description: "The Cellular Semantics team's work is supported by the Wellcome Trust, the Chan Zuckerberg Initiative, the NIH BRAIN Initiative (HMBA/BICAN) and Schmidt Futures."
+  description: "The Cellular Semantics team's work is supported by the Wellcome Trust, the Open Source for Science Fund, the Chan Zuckerberg Initiative, the NIH BRAIN Initiative (HMBA/BICAN) and Schmidt Futures."
   canonical: ""
   noindex: false
 ---
@@ -23,12 +23,18 @@ The team is core-funded by the Wellcome Trust through the Wellcome Sanger Instit
 
 > This research was funded in whole, or in part, by the Wellcome Trust [Grant number 220540/Z/20/A]. For the purpose of Open Access, the author has applied a CC BY public copyright licence to any Author Accepted Manuscript version arising from this submission.
 
+## Open Source for Science Fund
+
+[**Uberon: Powering the Anatomical Renaissance**](https://os4science.org/grant/uberon-powering-the-anatomical-renaissance/) — a 2026 award under the fund's *Foundational Libraries and Ecosystem Initiatives* track, supporting a trusted, human-governed agentic curation system for [Uberon](/team/projects/uberon/) and the [Cell Ontology](/team/projects/cell-ontology/), and linking anatomy to evidence-backed cell context and molecularly informed atlases.
+
+Led by Melissa Haendel (University of North Carolina at Chapel Hill), with Jim Balhoff (UNC Chapel Hill), Chris Mungall (Lawrence Berkeley National Laboratory) and David Osumi-Sutherland (Wellcome Sanger Institute) as co-leads. The [Open Source for Science Fund](https://os4science.org/) is a Renaissance Philanthropy initiative pooling philanthropic, public and industry funding for maintainers of research software. See the [announcement](/blog/os4science-uberon-grant/).
+
 ## Chan Zuckerberg Initiative (CZI)
 
 Supporting development and extension of the [Cell Ontology](/team/projects/cell-ontology/) and semantic tooling for single-cell data — including ontology coverage for Human Cell Atlas datasets, annotation of [CELLxGENE](https://cellxgene.cziscience.com/) content, our knowledge graph, and agentic ontology-editing and annotation workflows.
 
-- **Chan Zuckerberg Initiative DAF, grant BHDAF2026-011729** (current, 2026–2027) — Cell Ontology extension for published HCA atlases, agentic editing and annotation tools, and semantic support for CELLxGENE users.
-- **Chan Zuckerberg Initiative DAF, grant 2023-221471** (recently completed) — added hundreds of new cell type terms, flagged Cell-Ontology-annotated content in CELLxGENE Census, released a Neo4j knowledge graph combining CL with CELLxGENE metadata, and delivered semantic query tooling.
+- **Chan Zuckerberg Initiative DAF, grant BHDAF2026-011729** (current; began 1 February 2026, running to January 2027) — Cell Ontology extension for published Human Cell Atlas atlases, agentic ontology editing and annotation tools (including [CLARA](/team/projects/agentic-workflows/) and agentic dataset annotation), surveying unmet need across published HCA atlases, and semantic support for CELLxGENE users.
+- **Chan Zuckerberg Initiative DAF, grant 2023-221471** (completed) — added hundreds of new cell type terms, flagged Cell-Ontology-annotated content in CELLxGENE Census, released a Neo4j knowledge graph combining CL with CELLxGENE metadata, and delivered semantic query tooling.
 
 ## NIH BRAIN Initiative — Human and Mammalian Brain Atlas (HMBA)
 

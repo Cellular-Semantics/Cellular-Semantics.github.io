@@ -3,7 +3,7 @@ title: "Uberon"
 description: "Uberon — the cross-species anatomy ontology, to which the Cellular Semantics team is a major contributor."
 summary: ""
 date: 2026-07-07
-lastmod: 2026-07-07
+lastmod: 2026-12-03
 draft: false
 weight: 820
 toc: true
@@ -26,9 +26,11 @@ We are extending Uberon to include terms and structures from:
 
 - **The community** — responding to and integrating anatomy term requests from across the Uberon user community.
 - **HuBMAP Human Reference Atlas (HRA)** — anatomical structures underpinning the reference atlas of the healthy human body.
-- **Allen Brain Atlas anatomies** — ontologising and Uberon-mapping the Allen Institute brain StructureGraphs. These are maintained as standard OBO ontologies on the [brain-bican](https://github.com/brain-bican) organisation:
-  - **Developing Human Brain Atlas ontology (DHBA)** — [GitHub](https://github.com/brain-bican/developing_human_brain_atlas_ontology) · [OLS](https://www.ebi.ac.uk/ols4/ontologies/dhba)
-  - **Human Brain Atlas ontology (HBA)** — [GitHub](https://github.com/brain-bican/human_brain_atlas_ontology) · [OLS](https://www.ebi.ac.uk/ols4/ontologies/hba)
-  - **Mouse Brain Atlas ontology (MBA)** — [GitHub](https://github.com/brain-bican/mouse_brain_atlas_ontology) · [OLS](https://www.ebi.ac.uk/ols4/ontologies/mba)
-  - **Harmonized Ontology of Mammalian Brain Anatomy (HOMBA)** — harmonises mammalian brain anatomy across species and atlases: [GitHub](https://github.com/brain-bican/harmonized_ontology_of_mammalian_brain_anatomy_ontology)
+- **Allen Brain Atlas anatomies** — ontologising and Uberon-mapping the Allen Institute brain StructureGraphs, and harmonising mammalian brain anatomy across them. See [brain atlas ontologies](/team/projects/brain-atlas-ontologies/).
 - **Human Developmental Cell Atlas** — anatomical structures and developmental **niches**.
+
+## Powering the Anatomical Renaissance
+
+Uberon is one of two ontologies at the centre of [*Uberon: Powering the Anatomical Renaissance*](https://os4science.org/grant/uberon-powering-the-anatomical-renaissance/), a 2026 award from the [Open Source for Science Fund](https://os4science.org/) under its Foundational Libraries and Ecosystem Initiatives track. The project will build a trusted, human-governed agentic curation system to sustain Uberon and the [Cell Ontology](/team/projects/cell-ontology/), and to link anatomy to evidence-backed cell context and molecularly informed atlases.
+
+David Osumi-Sutherland is a co-lead, with Melissa Haendel (lead) and Jim Balhoff at the University of North Carolina at Chapel Hill and Chris Mungall at Lawrence Berkeley National Laboratory. See our [funding page](/team/funding/) and the [announcement](/blog/os4science-uberon-grant/).
