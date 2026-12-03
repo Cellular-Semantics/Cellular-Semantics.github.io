@@ -26,7 +26,7 @@ The project sets out to build a trusted, human-governed agentic curation system 
 
 - **Melissa Haendel** (lead) — University of North Carolina at Chapel Hill
 - **Jim Balhoff** (co-lead) — University of North Carolina at Chapel Hill
-- **Chris Mungall** (co-lead) — Lawrence Berkeley National LaboratoryI
+- **Chris Mungall** (co-lead) — Lawrence Berkeley National Laboratory
 - **David Osumi-Sutherland** (co-lead) — Wellcome Sanger Institute
 
 ## Why this matters
