@@ -10,6 +10,7 @@ Extracted from `website Copy 2025.docx`, centre-cropped to 400x400 JPEG.
 | File | Assumed to be | Displayed |
 | --- | --- | --- |
 | `ugur.jpg` | Uğur Bayındır | yes (current member) |
+| `courtney.jpg` | Courtney Townend | yes (current member) — uploaded directly, identity confirmed by the uploader |
 | `huseyin.jpg` | Huseyin Kir | yes (former member) |
 | `caroline.jpg` | Caroline Eastwood | yes (former member) |
 | `jasmine.jpg` | Jasmine Belfiore | yes (former member) |
@@ -23,7 +24,6 @@ Extracted from `website Copy 2025.docx`, centre-cropped to 400x400 JPEG.
 ## Still needed
 
 - `david.jpg` — David Osumi-Sutherland
-- `courtney.jpg` — Courtney Townend
 - `maria.jpg` — Maria Keays
 - Andrea Domínguez Rivera (former member) — no photo in the docx
 

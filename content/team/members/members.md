@@ -32,9 +32,16 @@ Uğur develops, maintains and optimises the technical frameworks that drive our 
 </div>
 </div>
 
+<div style="display:flex;gap:1.25rem;align-items:flex-start;margin:2rem 0;flex-wrap:wrap;">
+<img src="/images/team/courtney.jpg" alt="Courtney Townend" width="110" height="110" loading="lazy" style="border-radius:50%;object-fit:cover;width:110px;height:110px;flex:0 0 110px;">
+<div style="flex:1 1 18rem;min-width:0;">
+
 ### Courtney Townend — Ontology Curator
 
 Courtney joined the team in September 2026. She works on Cell Ontology curation for brain and atlas cell types, generating evidence-backed atlas reports and extending the ontology from them, and brings a coding and machine-learning background to the agentic workflows the curation now runs on.
+
+</div>
+</div>
 
 ### Maria Keays — Senior Software Developer
 
