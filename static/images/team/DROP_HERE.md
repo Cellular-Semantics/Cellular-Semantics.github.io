@@ -27,11 +27,23 @@ Extracted from `website Copy 2025.docx`, centre-cropped to 400x400 JPEG.
 - `maria.jpg` — Maria Keays
 - Andrea Domínguez Rivera (former member) — no photo in the docx
 
-Drop a square-ish JPEG in here at roughly 400x400 and add the matching
-`<img src="/images/team/<name>.jpg" …>` block in `members.md`, copying the
-pattern used for Uğur.
+Until a photo arrives, that person shows a teal disc with their initials, so
+the page stays even. To add one: drop a square-ish JPEG in here at roughly
+400x400, then in `members.md` swap
 
-## Also outstanding
+    <span class="cs-avatar cs-avatar-placeholder" aria-hidden="true">XY</span>
 
-- `static/images/logo.png` — referenced by the theme, not present.
-- `assets/cover.png` is still the stock Doks cover image.
+for
+
+    <img class="cs-avatar" src="/images/team/<name>.jpg" alt="<Full Name>" width="112" height="112" loading="lazy">
+
+(use width/height 84 for former members).
+
+## Brand assets
+
+- `static/images/logo.svg` — full logo with wordmark, for slides and posters.
+- `assets/logo-mark.svg` — the glyph alone. The navbar renders it as a CSS mask
+  (inlined as a data URI in `_custom.scss`) so it follows the text colour; edit
+  both if the mark ever changes.
+- `assets/favicon.png`, `favicon.svg`, `mask-icon.svg`, `cover.png` — generated
+  from the same mark and palette.

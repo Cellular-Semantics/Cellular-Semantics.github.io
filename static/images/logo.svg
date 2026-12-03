@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" role="img" aria-label="Cellular Semantics">
+  <g fill="none" stroke="#15697a" stroke-width="3.2" stroke-linecap="round">
+    <path d="M36 22 L21 48 M36 22 L51 48 M21 48 L51 48"/>
+  </g>
+  <circle cx="36" cy="22" r="9.5" fill="#15697a"/>
+  <circle cx="36" cy="22" r="3.6" fill="#ffffff"/>
+  <circle cx="21" cy="48" r="7.4" fill="#2a9fb5"/>
+  <circle cx="21" cy="48" r="2.8" fill="#ffffff"/>
+  <circle cx="51" cy="48" r="7.4" fill="#2a9fb5"/>
+  <circle cx="51" cy="48" r="2.8" fill="#ffffff"/>
+  <text x="76" y="33" font-family="Jost, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#0b3d46" letter-spacing="0.4">Cellular Semantics</text>
+  <text x="77" y="54" font-family="Jost, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#15697a" letter-spacing="1.5">WELLCOME SANGER INSTITUTE</text>
+</svg>
