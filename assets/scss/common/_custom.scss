@@ -1,1 +1,245 @@
-// Put your custom SCSS code here
+// Cellular Semantics — custom styles
+// Brand variables live in _variables-custom.scss
+
+// ---------------------------------------------------------------------------
+// Navbar logo mark
+//
+// Drawn as a CSS mask so the single monochrome SVG picks up the current text
+// colour and works in both colour modes without a second asset.
+// ---------------------------------------------------------------------------
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+
+    &::before {
+        content: "";
+        display: block;
+        flex: 0 0 auto;
+        width: 1.75rem;
+        height: 1.75rem;
+        background-color: $primary;
+        -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%20fill=%22none%22%20stroke=%22currentColor%22%20stroke-width=%223%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cpath%20d=%22M32%2018%20L17%2044%20M32%2018%20L47%2044%20M17%2044%20L47%2044%22/%3E%20%3Ccircle%20cx=%2232%22%20cy=%2218%22%20r=%229%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2232%22%20cy=%2218%22%20r=%223.4%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2244%22%20r=%227%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2244%22%20r=%222.6%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2247%22%20cy=%2244%22%20r=%227%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2247%22%20cy=%2244%22%20r=%222.6%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3C/svg%3E") no-repeat center / contain;
+        mask: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%20fill=%22none%22%20stroke=%22currentColor%22%20stroke-width=%223%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cpath%20d=%22M32%2018%20L17%2044%20M32%2018%20L47%2044%20M17%2044%20L47%2044%22/%3E%20%3Ccircle%20cx=%2232%22%20cy=%2218%22%20r=%229%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2232%22%20cy=%2218%22%20r=%223.4%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2244%22%20r=%227%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2244%22%20r=%222.6%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2247%22%20cy=%2244%22%20r=%227%22%20fill=%22currentColor%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2247%22%20cy=%2244%22%20r=%222.6%22%20fill=%22%23fff%22%20stroke=%22none%22/%3E%20%3C/svg%3E") no-repeat center / contain;
+    }
+}
+
+@include color-mode(dark) {
+    .navbar-brand::before {
+        background-color: $cs-teal-300;
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Home page
+// ---------------------------------------------------------------------------
+
+.cs-hero-lead {
+    font-size: $font-size-xl;
+    max-width: 40ch;
+    margin-inline: auto;
+}
+
+// Feature cards under the hero
+.cs-feature-card {
+    height: 100%;
+    padding: 1.75rem 1.5rem;
+    border: 1px solid $gray-200;
+    border-radius: $card-border-radius;
+    background: #fff;
+    text-align: left;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        border-color 0.15s ease;
+
+    h2 {
+        margin-top: 0;
+        margin-bottom: 0.5rem;
+        font-size: $font-size-md;
+    }
+
+    p {
+        margin-bottom: 0;
+        font-size: 0.95rem;
+    }
+
+    &:hover {
+        transform: translateY(-2px);
+        border-color: $primary;
+        box-shadow: 0 0.5rem 1.5rem rgba($cs-teal-900, 0.08);
+    }
+
+    .cs-feature-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.25rem;
+        height: 2.25rem;
+        margin-bottom: 0.9rem;
+        border-radius: 0.5rem;
+        background: $cs-teal-100;
+        color: $primary;
+    }
+}
+
+@include color-mode(dark) {
+    .cs-feature-card {
+        background: lighten($body-bg-dark, 4%);
+        border-color: lighten($body-bg-dark, 10%);
+
+        &:hover {
+            border-color: $cs-teal-300;
+            box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4);
+        }
+
+        .cs-feature-icon {
+            background: rgba($cs-teal-300, 0.14);
+            color: $cs-teal-300;
+        }
+    }
+}
+
+// News callout on the home page
+.cs-news {
+    display: block;
+    max-width: 44rem;
+    margin: 1.75rem auto 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid $gray-200;
+    border-left: 3px solid $primary;
+    border-radius: 0.5rem;
+    background: $cs-teal-100;
+    text-align: left;
+    font-size: 0.95rem;
+
+    p {
+        margin-bottom: 0.5rem;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    .cs-news-label {
+        display: inline-block;
+        margin-right: 0.4rem;
+        font-weight: 700;
+        color: $cs-teal-900;
+    }
+}
+
+@include color-mode(dark) {
+    .cs-news {
+        background: rgba($cs-teal-300, 0.08);
+        border-color: lighten($body-bg-dark, 10%);
+        border-left-color: $cs-teal-300;
+
+        .cs-news-label {
+            color: $cs-teal-300;
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Team members
+// ---------------------------------------------------------------------------
+
+.cs-person {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin: 2.25rem 0;
+
+    // Headings inside a person block shouldn't carry the theme's top margin
+    h3 {
+        margin-top: 0;
+    }
+
+    > .cs-person-body {
+        flex: 1 1 18rem;
+        min-width: 0;
+
+        > *:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.cs-avatar {
+    flex: 0 0 auto;
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: $cs-teal-100;
+    box-shadow: 0 0 0 1px rgba($cs-teal-900, 0.08);
+}
+
+// Fallback disc with initials, for members with no photo yet
+.cs-avatar-placeholder {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.9rem;
+    letter-spacing: 0.02em;
+    color: $primary;
+    background: $cs-teal-100;
+    user-select: none;
+}
+
+.cs-person-alumni {
+    margin: 1.5rem 0;
+    gap: 1.25rem;
+
+    .cs-avatar {
+        width: 84px;
+        height: 84px;
+    }
+
+    .cs-avatar-placeholder {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .cs-person {
+        gap: 1rem;
+    }
+
+    .cs-avatar {
+        width: 84px;
+        height: 84px;
+    }
+
+    .cs-person-alumni .cs-avatar {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+@include color-mode(dark) {
+    .cs-avatar {
+        background: rgba($cs-teal-300, 0.14);
+        box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+
+    .cs-avatar-placeholder {
+        color: $cs-teal-300;
+        background: rgba($cs-teal-300, 0.14);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Tables — the brain atlas ontology table in particular
+// ---------------------------------------------------------------------------
+
+.docs main table,
+.blog main table {
+    th {
+        white-space: nowrap;
+    }
+}

@@ -4,8 +4,8 @@
     <div class="col-lg-12 text-center">
       <h1>{{ .Title }}</h1>
     </div>
-    <div class="col-lg-9 col-xl-8 text-center">
-      <p class="lead">{{ .Params.lead | safeHTML }}</p>
+    <div class="col-lg-11 col-xl-10 text-center">
+      <p class="lead cs-hero-lead">{{ .Params.lead | safeHTML }}</p>
       <a class="btn btn-primary btn-cta rounded-pill btn-lg my-3" href="/team/{{ if site.Params.doks.docsVersioning }}{{ site.Params.doks.docsVersion }}/{{ end }}projects/overview/" role="button">Explore our projects</a>
       {{ .Content }}
     </div>
@@ -22,38 +22,50 @@
   {{ if eq $.Site.Language.LanguageName "English" }}
   <section class="section section-md section-features">
     <div class="container">
-      <div class="row justify-content-center text-center">
-        <div class="col-lg-5">
-          <h2 class="h4">Ontologies</h2>
-          <p>We develop the <a href="/team/projects/cell-ontology/">Cell Ontology</a> and contribute to <a href="/team/projects/uberon/">Uberon</a> — community standards for cell types and anatomy.</p>
+      <div class="row justify-content-center g-4">
+
+        <div class="col-md-8 col-lg-5 col-xl-4">
+          <div class="cs-feature-card">
+            <span class="cs-feature-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"></circle><circle cx="5" cy="19" r="2"></circle><circle cx="19" cy="19" r="2"></circle><path d="M12 7v4M12 11l-6 6M12 11l6 6"></path></svg>
+            </span>
+            <h2 class="h4">Ontologies</h2>
+            <p>We develop the <a href="/team/projects/cell-ontology/">Cell Ontology</a> and contribute to <a href="/team/projects/uberon/">Uberon</a> — community standards for cell types and anatomy.</p>
+          </div>
         </div>
-        <div class="col-lg-5">
-          <h2 class="h4">Agentic AI workflows</h2>
-          <p>Evidence-grounded <a href="/team/projects/agentic-workflows/">AI tools</a> for querying atlases, interpreting cell types and recording annotation evidence.</p>
+
+        <div class="col-md-8 col-lg-5 col-xl-4">
+          <div class="cs-feature-card">
+            <span class="cs-feature-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"></rect><path d="M12 8V4M9 4h6M9 14h.01M15 14h.01M9.5 17.5h5"></path></svg>
+            </span>
+            <h2 class="h4">Agentic AI workflows</h2>
+            <p>Evidence-grounded <a href="/team/projects/agentic-workflows/">AI tools</a> for querying atlases, interpreting cell types and recording annotation evidence.</p>
+          </div>
         </div>
-        <div class="col-lg-5">
-          <h2 class="h4">Taxonomies</h2>
-          <p>Data-driven <a href="/team/projects/taxonomies/">cell-type taxonomies</a> of the mammalian brain, built with the BRAIN Initiative Cell Census Network.</p>
+
+        <div class="col-md-8 col-lg-5 col-xl-4">
+          <div class="cs-feature-card">
+            <span class="cs-feature-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M12 20V4M19 20v-6"></path><path d="M3 20h18"></path></svg>
+            </span>
+            <h2 class="h4">Taxonomies</h2>
+            <p>Data-driven <a href="/team/projects/taxonomies/">cell-type taxonomies</a> of the mammalian brain, built with the BRAIN Initiative Cell Census Network.</p>
+          </div>
         </div>
-        <div class="col-lg-5">
-          <h2 class="h4">Standards &amp; tools</h2>
-          <p>The <a href="/team/projects/standards-and-tools/">Cell Annotation Schema</a> and tools for capturing and reusing cell type annotations.</p>
+
+        <div class="col-md-8 col-lg-5 col-xl-4">
+          <div class="cs-feature-card">
+            <span class="cs-feature-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 13h6M9 17h4"></path></svg>
+            </span>
+            <h2 class="h4">Standards &amp; tools</h2>
+            <p>The <a href="/team/projects/standards-and-tools/">Cell Annotation Schema</a> and tools for capturing and reusing cell type annotations.</p>
+          </div>
         </div>
+
       </div>
     </div>
   </section>
   {{ end }}
-{{ end }}
-
-{{ define "sidebar-footer" }}
-{{ if site.Params.doks.sectionFooter -}}
-<section class="section section-md container-fluid bg-light">
-  <div class="row justify-content-center text-center">
-    <div class="col-lg-7">
-      <h2 class="mt-2">Start building with Doks today</h2>
-      <a class="btn btn-primary rounded-pill px-4 my-2" href="/docs/{{ if site.Params.doks.docsVersioning }}{{ site.Params.doks.docsVersion }}/{{ end }}prologue/introduction/" role="button">{{ i18n "get-started" }}</a>
-    </div>
-  </div>
-</section>
-{{ end -}}
 {{ end }}
