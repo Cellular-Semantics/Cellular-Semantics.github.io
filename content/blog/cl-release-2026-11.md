@@ -24,15 +24,19 @@ The [13 November 2026 Cell Ontology release](https://github.com/obophenotype/cel
 
 These cover taxonomy nodes — cell sets — that are *stable* between the Whole Mouse Brain taxonomy v1 (Yao et al. 2023) and the new consensus Whole Mouse Brain taxonomy, which merges WMBv1 single-cell data with the Macosko lab's whole-brain single-nucleus data. Stability across independently generated datasets is the point: these are the cell sets you can rely on as reference targets.
 
-Data-driven types are only useful if they connect to what neuroscientists already know, so we have extended the ontology's classical and grouping types to meet them: **48 new region × neurotransmitter grouping classes** — cerebral cortex GABAergic neuron, hypothalamus histaminergic neuron, medial ganglionic eminence derived GABAergic neuron — alongside classical types such as hippocampal bistratified interneuron and trilaminar cell.
+Data-driven types are only useful if they connect to what neuroscientists already know, so we have extended the ontology's classical and grouping types to meet them: **48 new region × neurotransmitter grouping classes**, e.g.  hypothalamus histaminergic neuron, medial ganglionic eminence derived GABAergic neuron — alongside classical types such as hippocampal bistratified interneuron and trilaminar cell.
 
 The release also untangles a long-standing conflation. "Interneuron" is now `interneuron (sensu lato)`, split into `local interneuron` and `projection neuron`, with the old short-range and long-range CNS interneuron classes obsoleted.
 
 ## A proper gut epithelium, and more
 
-Fifteen new terms plus a wave of renames finally give the crypt–villus maturation axis a real representation: progenitor → immature → intermediate → mid-villus → villus tip, with the matching crypt series for colon. This supports the Human Cell Atlas gut atlas.
+As part of our work on the Human Cell Atlas integration atlases - available through the [Cell Annotaton Platform (CAP)](https://celltype.info), we are working towards complete coverage of HCA atlas cell types in CL - with links to reference data on CAP.  Relevant edits this month.
 
-Kidney gained new terms too — including Norn cells, the EPO-producing interstitial stromal cells that sense hypoxia — along with additions for bone marrow, adipose, tonsil, pancreatic islet and salivary gland. On the comparative side, the ontology is reaching beyond mammals: crustin and transglutaminase hemocytes from penaeid shrimp, hepatopancreas resorptive and fibrillar cells, and Ecdysozoa taxon constraints.
+Fifteen new terms plus a wave of renames finally give the crypt–villus maturation axis a real representation: progenitor → immature → intermediate → mid-villus → villus tip, with the matching crypt series for colon. This supports the Human Cell Atlas gut atlas. Kidney gained new terms too — including Norn cells, the EPO-producing interstitial stromal cells that sense hypoxia.
+
+In work with the HubMap Human Cell Atlas and Pan Azumith projects we added terms for bone marrow endothelia, adipose mesothelium, tonsil, pancreatic islet and salivary gland.
+
+On the comparative side, the ontology is reaching beyond mammals: crustin and transglutaminase hemocytes from penaeid shrimp, hepatopancreas resorptive and fibrillar cells.
 
 ## Agentic curation, in production
 
