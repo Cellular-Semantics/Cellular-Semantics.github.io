@@ -39,6 +39,7 @@ Our work spans open community standards, data-driven taxonomies, and a growing s
 
 ## Agentic AI workflows
 
-- [**ask-census**](/team/projects/agentic-workflows/#ask-census), [**Atlas-reporter**](/team/projects/agentic-workflows/#atlas-reporter) and [**evidencell**](/team/projects/agentic-workflows/#evidencell) — evidence-grounded AI tools for querying atlases, interpreting cell types, and recording annotation evidence.
+- [**CLARA**](/team/projects/agentic-workflows/#clara), [**ask-census**](/team/projects/agentic-workflows/#ask-census), [**Atlas-reporter**](/team/projects/agentic-workflows/#atlas-reporter) and [**evidencell**](/team/projects/agentic-workflows/#evidencell) — evidence-grounded AI tools for curating the Cell Ontology, querying atlases, interpreting cell types, and recording annotation evidence.
+- [**Agentic skills**](/team/projects/skills/) — `atlas-skills` and `cap_skills`: the capabilities above, factored out as installable skills anyone can use, developed against a ladder that takes each one from unaudited to schema-declared, evaluated and hook-guarded.
 
 We also contribute to shared open infrastructure including the [Ontology Development Kit](https://github.com/INCATools/ontology-development-kit), [Dead Simple OWL Design Patterns](https://github.com/INCATools/dead_simple_owl_design_patterns), and the [Ontology Lookup Service (OLS)](https://www.ebi.ac.uk/ols4/).

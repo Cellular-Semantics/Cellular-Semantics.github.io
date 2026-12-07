@@ -17,6 +17,8 @@ seo:
 
 We build **agentic AI workflows** that put semantic technologies and large language models to work on real single-cell problems. A common thread runs through all of them: every claim is grounded in verifiable evidence — ontology identifiers, atlas metadata, or verbatim quotes from the literature — with validation steps that catch and correct hallucination.
 
+Capabilities that prove themselves in one of these projects get factored out into installable [**agentic skills**](/team/projects/skills/) that any agent can pick up — currently `atlas-skills` and `cap_skills`, both public.
+
 ## CLARA
 
 **CL Accuracy Reference Agent** — the agentic curation pipeline that now does a substantial share of day-to-day editing on the [Cell Ontology](/team/projects/cell-ontology/). CLARA drafts new term requests, fills out textual definitions, fixes logical definitions and carries out structural refactors, then routes every change through standard ontology QC and human review before it can merge.
