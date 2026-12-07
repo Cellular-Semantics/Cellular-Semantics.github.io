@@ -3,7 +3,7 @@ title: "Cellular Semantics"
 description: "Sanger Cellular Semantics team — agentic AI and semantic technologies for cell atlas annotation, interpretation and analysis."
 lead: "We use agentic AI and semantic technologies to support cell atlas annotation, interpretation and analysis."
 date: 2023-09-07T16:33:54+02:00
-lastmod: 2026-12-03T00:00:00+00:00
+lastmod: 2026-12-03T12:00:00+00:00
 draft: false
 seo:
   title: "Cellular Semantics"
@@ -12,9 +12,13 @@ seo:
   noindex: false
 ---
 
-📣 **News:** we are part of [*Uberon: Powering the Anatomical Renaissance*](/blog/os4science-uberon-grant/) — a 2026 [Open Source for Science Fund](https://os4science.org/) award to build human-governed agentic curation for [Uberon](/team/projects/uberon/) and the [Cell Ontology](/team/projects/cell-ontology/).
+<div class="cs-news">
+
+<span class="cs-news-label">📣&nbsp;News</span> We are part of [*Uberon: Powering the Anatomical Renaissance*](/blog/os4science-uberon-grant/) — a 2026 [Open Source for Science Fund](https://os4science.org/) award to build human-governed agentic curation for [Uberon](/team/projects/uberon/) and the [Cell Ontology](/team/projects/cell-ontology/).
 
 Earlier in November, the [Cell Ontology release of 13 November 2026](/blog/cl-release-2026-11/) added 360 cell types — and for the first time a substantial share of the editorial work was done by an [evidence-grounded curation agent](/team/projects/agentic-workflows/).
+
+</div>
 
 Part of the Wellcome Sanger Institute's [Cellular Genomics Programme](https://www.sanger.ac.uk/programme/cellular-genomics/), the **Cellular Semantics** team builds ontologies, standards and AI-driven tools that help biologists and databases agree on **what cell types are**, describe them consistently, and connect them to the data and evidence behind them.
 

@@ -1,1 +1,25 @@
-// Put your custom SCSS variables here
+// Cellular Semantics brand
+//
+// Imported after the theme's _variables-overrides.scss and before Bootstrap's
+// own _variables.scss, so plain assignments here win over both.
+
+// Brand palette — teal, chosen to sit apart from the Sanger house blue
+// while staying legible in both colour modes.
+$cs-teal-900: #0b3d46;
+$cs-teal-700: #15697a; // 6.3:1 on white — safe for body links
+$cs-teal-500: #2a9fb5;
+$cs-teal-300: #7fd4e3; // 10.5:1 on the dark background
+$cs-teal-100: #e4f4f7;
+
+// Light mode
+$primary: $cs-teal-700;
+
+// Dark mode — the theme derives buttons and focus rings from $link-color-dark
+$link-color-dark: $cs-teal-300;
+$button-color-dark: $cs-teal-300;
+$focus-color-dark: lighten($cs-teal-300, 5%);
+$navbar-dark-hover-color: $cs-teal-300;
+$navbar-dark-active-color: $cs-teal-300;
+
+// Cards sit on the page rather than floating in a box
+$card-border-radius: 0.75rem;
