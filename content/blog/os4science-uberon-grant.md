@@ -1,5 +1,6 @@
 ---
 title: "Uberon: Powering the Anatomical Renaissance"
+slug: "os4science-uberon-grant"
 description: "The Open Source for Science Fund has awarded Uberon: Powering the Anatomical Renaissance — a project to build human-governed agentic curation for Uberon and the Cell Ontology. David Osumi-Sutherland is a co-lead."
 summary: "A 2026 Open Source for Science Fund award to sustain Uberon and the Cell Ontology through human-governed agentic curation — led by Melissa Haendel, with David Osumi-Sutherland as co-lead."
 date: 2026-11-25

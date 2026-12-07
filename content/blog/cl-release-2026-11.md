@@ -1,5 +1,6 @@
 ---
 title: "Cell Ontology release: 360 new cell types, and a curation agent in production"
+slug: "cl-release-2026-11"
 description: "The 13 November 2026 Cell Ontology release adds 360 classes — and for the first time a substantial share of the merged editorial work was authored by an evidence-grounded curation agent."
 summary: "360 new classes, 276 of them mouse brain cell types stable across two independently generated whole-brain taxonomies, each linked to reference data, scored marker sets and spatially derived locations — and 27 of 77 merged pull requests authored by CLARA."
 date: 2026-11-13
