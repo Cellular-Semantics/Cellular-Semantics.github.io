@@ -1,48 +1,53 @@
 ---
 title: "Home"
-layout: homelay
 permalink: /
+layout: page
 ---
 
-<h1 class="home-hero">{{ site.name }}</h1>
-<p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
+We use agentic AI and semantic technologies to support cell atlas annotation,
+interpretation and analysis.
 
-<div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Parton Model</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
-</div>
+> **📣 News** — We are part of [*Uberon: Powering the Anatomical Renaissance*](/blog/os4science-uberon-grant/),
+> a 2026 [Open Source for Science Fund](https://os4science.org/) award to build
+> human-governed agentic curation for [Uberon](/team/projects/uberon/) and the
+> [Cell Ontology](/team/projects/cell-ontology/).
+>
+> Earlier in November, the [Cell Ontology release of 13 November 2026](/blog/cl-release-2026-11/)
+> added 360 cell types — and for the first time a substantial share of the
+> editorial work was done by an [evidence-grounded curation agent](/team/projects/agentic-workflows/).
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+Part of the Wellcome Sanger Institute's [Cellular Genomics Programme](https://www.sanger.ac.uk/programme/cellular-genomics/),
+the **Cellular Semantics** team builds ontologies, standards and AI-driven tools
+that help biologists and databases agree on **what cell types are**, describe
+them consistently, and connect them to the data and evidence behind them.
 
-<div class="callout callout-success" markdown="0">
-<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.</p>
-</div>
+We develop and curate the [**Cell Ontology**](/team/projects/cell-ontology/) —
+the community standard vocabulary of cell types used across single-cell and
+spatial atlases — and are major contributors to the [**Uberon**](/team/projects/uberon/)
+anatomy ontology. Around these we build [**agentic AI workflows**](/team/projects/agentic-workflows/),
+[**standards**](/team/projects/standards-and-tools/) for recording annotation
+evidence, and data-driven [**taxonomies**](/team/projects/taxonomies/) of brain
+cell types.
 
-<div class="banner-frame" markdown="0">
-<img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-<div class="banner-caption">Examples of Feynman diagrams. Feynman R., <em>The theory of positrons. Phys. Rev.</em> (1949)</div>
-</div>
+In July 2026 we ran [*Cell Type Knowledge in the Age of Foundation Models and Agentic AI*](https://cellular-semantics.github.io/ICBO_2026_workshop/),
+a workshop at ICBO 2026 in Washington DC.
 
-{% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
-{% if selected contains "pub-entry" %}
-## Selected publications
+## Cell types in place
 
-<div class="section-card selected-pubs" markdown="0">
-{{ selected }}
-<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications' | relative_url }}">All publications &rarr;</a></p>
-</div>
-{% endif %}
+[**evidencell**](/team/projects/agentic-workflows/) triangulates what is known
+about a cell type. Rather than relying on any single line of evidence, it brings
+spatial domain calling, marker expression, neurotransmitter identity and
+annotation transfer to bear on the same question, and only commits to a mapping
+when they agree.
 
-## About me
+Take the anterodorsal thalamic nucleus (AD) excitatory projection neuron.
+evidencell's domain calling placed the Whole Mouse Brain cell set
+*2614 AD Serpinb7 Glut_1* in the CCF AD domain; markers, neurotransmitter
+identity and annotation transfer independently agreed.
 
-I am a physicist working in the field of quantum mechanics and quantum electrodynamics.
-I received my undergraduate degree in physics from the Massachusetts Institute of Technology (MIT) in 1939 and went on to earn my PhD from Princeton University in 1942.
-After completing my doctoral studies, I worked on the Manhattan Project, where I helped develop the first atomic bombs.
-After the war, I returned to academia, holding teaching and research positions at Cornell and now at the California Institute of Technology.
+<p class="fig-links"><a href="https://www.ebi.ac.uk/ols4/ontologies/cl/classes?obo_id=CL:4301071">CL:4301071</a><span class="sep">&middot;</span><span class="term-label">2614 AD Serpinb7 Glut_1</span></p>
+
+<!-- TODO: restore the four figure cards (AD, TRN, Purkinje, dLGN) from the
+     evidencell slides, each with its CL term and ABC Atlas deep link. The
+     source images were lost with the original prototype and need re-exporting
+     from the slide deck. -->

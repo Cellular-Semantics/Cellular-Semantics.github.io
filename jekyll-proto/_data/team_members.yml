@@ -1,20 +1,35 @@
-# Current students and postdocs.
-# Each entry needs: name, photo, info
-# Optional: email, website, scholar, github
-# Photos go in images/ or images/team/
+# Current team. Each entry needs name, photo, info.
+# Optional: orcid, website, linkedin, github, email
+# Photos live in images/team/.
 
-- name: George Zweig
-  photo: team/george-zweig.svg
-  info: PhD Student, Quark Model
+- name: Uğur Bayındır
+  photo: team/ugur.jpg
+  role: Semantic Web Developer
+  info: >
+    Uğur develops, maintains and optimises the technical frameworks that drive
+    our ontologies and tools, ensuring they remain accessible, scalable and
+    interoperable for a diverse user base.
+  linkedin: https://www.linkedin.com/in/ugurbayindir/
+  # No ORCID found.
 
-- name: Albert Hibbs
-  photo: team/albert-hibbs.svg
-  info: PhD Student, Quantum Mechanics
+- name: Courtney Townend
+  photo: team/courtney.jpg
+  role: Computational Biologist
+  info: >
+    Courtney joined the team in September 2026. She works on Cell Ontology
+    curation for brain and atlas cell types, generating evidence-backed atlas
+    reports and extending the ontology from them, and brings a coding and
+    machine-learning background to the agentic workflows the curation now runs
+    on.
+  orcid: https://orcid.org/0009-0003-5092-2089
+  linkedin: https://www.linkedin.com/in/courtneytownend/
 
-- name: Thomas Curtright
-  photo: team/thomas-curtright.svg
-  info: PhD Student, Quantum Field Theory
-
-- name: "This could be you!"
-  photo: rock.jpg
-  info: See openings for more info
+- name: Maria Keays
+  photo: team/maria.jpg
+  role: Computational Biologist
+  info: >
+    Maria works on data pipelines and curation infrastructure supporting Cell
+    Ontology extension and atlas annotation, in partnership with Courtney on
+    atlas report generation and review.
+  orcid: https://orcid.org/0000-0003-2034-601X
+  linkedin: https://www.linkedin.com/in/maria-keays-81b79b39/

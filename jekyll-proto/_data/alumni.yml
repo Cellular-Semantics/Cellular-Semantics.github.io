@@ -1,14 +1,40 @@
-# Former lab members, shown in a table on the Team page.
-# Each entry needs: name, duration, info
+# Former team members, most recent first.
 
-- name: Albert Hibbs
-  duration: 1951-55
-  info: Now at Jet Propulsion Laboratory
+- name: Huseyin Kir
+  photo: team/huseyin.jpg
+  role: Senior Semantic Web Developer
+  info: >
+    Specialising in semantic web technologies, knowledge graphs, multi-agent
+    systems and NLP.
+  orcid: https://orcid.org/0000-0002-3315-2794
+  linkedin: https://uk.linkedin.com/in/huseyin-kir
 
-- name: William Frazer
-  duration: 1954-58
-  info: Now Professor at UC San Diego
+- name: Andrea Domínguez Rivera
+  photo: team/andrea.jpg
+  role: Neurobiology curator
+  info: Extending the Cell Ontology with brain cell types from BICAN data.
+  linkedin: https://www.linkedin.com/in/andrea-d-r-1727a45a/
+  # No ORCID found.
 
-- name: Robert Hellwarth
-  duration: 1952-56
-  info: Now Professor at USC
+- name: Caroline Eastwood
+  photo: team/caroline.jpg
+  role: Cell Ontology curator
+  info: Capturing terms to improve datasets hosted on CELLxGENE.
+  orcid: https://orcid.org/0009-0000-8480-9277
+  linkedin: https://www.linkedin.com/in/carolineeastwood/
+
+- name: Jasmine Belfiore
+  photo: team/jasmine.jpg
+  role: Cell Ontology curator
+  info: >
+    Contributing to the Human Cell Atlas in collaboration with the
+    <a href="https://celltype.info/">Cell Annotation Platform</a> (CAP).
+  orcid: https://orcid.org/0009-0005-7919-4905
+
+- name: Alida Avola
+  photo: team/alida.jpg
+  role: Scientific curator
+  info: >
+    Working with the BRAIN Initiative Cell Census Network on extending the
+    Cell Ontology with brain cell types.
+  orcid: https://orcid.org/0000-0002-0098-8958
