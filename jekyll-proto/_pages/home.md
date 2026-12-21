@@ -13,8 +13,9 @@ interpretation and analysis.
 will build the next generation of <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>,
 taking it beyond <em>Drosophila</em> into comparative brain research. Led by Professor
 Douglas Armstrong at the University of Edinburgh, with co-investigators at Edinburgh
-and the University of Cambridge. <strong>David Osumi-Sutherland is a co-investigator
-and will lead the project's agentic AI development</strong>, joining Edinburgh in 2027.</p>
+and the University of Cambridge. The grant begins on 1 April 2027.
+<strong>David Osumi-Sutherland is a co-investigator from the start and will lead the
+project's agentic AI development</strong>, joining Edinburgh in July 2027.</p>
 <p>The platform will bring together all major fruit fly connectomes and host the first
 brain connectome for <em>Aedes aegypti</em>, the mosquito that spreads dengue and Zika.
 It adds a natural-language assistant for querying the data in plain English and other
