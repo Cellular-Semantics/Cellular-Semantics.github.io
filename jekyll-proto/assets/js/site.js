@@ -169,7 +169,12 @@
         }
       });
     }, {
-      threshold: 0.1,
+      // MIGRATION PATCH: was 0.1. IntersectionObserver's threshold is the ratio
+      // of the intersecting area to the TARGET's own box, not to the viewport,
+      // so any section taller than 10x the viewport can never reach 0.1 and
+      // never gets .visible. The publications page (~16,500px) is one. Use 0,
+      // which fires as soon as any part of the target is on screen.
+      threshold: 0,
       rootMargin: '0px 0px -40px 0px'
     });
 

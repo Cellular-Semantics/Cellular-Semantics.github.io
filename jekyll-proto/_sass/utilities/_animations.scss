@@ -2,16 +2,23 @@
 // Animations — subtle, scholarly
 // =============================================================
 
-.fade-in-section {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-
-  &.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
+// MIGRATION PATCH: upstream starts this at opacity 0 and reveals it by adding
+// .visible from an IntersectionObserver with threshold 0.1. That threshold is
+// the ratio of the intersecting area to the TARGET's own bounding box, not to
+// the viewport, so a section taller than 10x the viewport can never satisfy it
+// and stays invisible forever. The publications page is one such section
+// (~16,500px), and it rendered blank.
+//
+// Fixed here, at the source of the rule, rather than overridden from a
+// stylesheet imported earlier: an override with equal specificity loses to
+// this file, which main.scss imports last. The animation is dropped outright
+// rather than made conditional, because a reveal animation is not worth a
+// class of page that silently fails to render.
+.fade-in-section,
+.fade-in-section.visible {
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 
 // Back-to-top floating button

@@ -2,17 +2,6 @@
 // Figures, workflow diagrams, and local fixes
 // =============================================================
 
-// Local fix: upstream hides .fade-in-section at opacity 0 and reveals it via
-// an IntersectionObserver with threshold 0.1. That threshold is the ratio of
-// the intersecting area to the TARGET's own box, so on a section taller than
-// 10x the viewport (the publications page is ~16,500px) it can never be met
-// and the section stays invisible forever. Disable the animation outright.
-.fade-in-section,
-.fade-in-section.visible {
-  opacity: 1;
-  transform: none;
-}
-
 .section-lede {
   font-size: 1.05rem;
   line-height: 1.7;
