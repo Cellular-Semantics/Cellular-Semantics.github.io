@@ -52,10 +52,16 @@
   margin-top: var(--space-1);
 }
 
-// Selected publications on the home page: no list numbering
-.selected-pubs ol.bibliography {
+// No list numbering on any bibliography. jekyll-scholar emits an <ol>, but a
+// counter adds nothing here and actively misleads: each entry already shows a
+// year badge, and the list is date-descending, so the numbers run downwards
+// and look like a ranking.
+ol.bibliography {
   list-style: none;
   padding-left: 0;
+}
+
+.selected-pubs ol.bibliography {
   margin-bottom: 0;
 }
 

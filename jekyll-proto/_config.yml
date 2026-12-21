@@ -75,8 +75,6 @@ scholar:
   replace_strings: true
   join_strings: true
   query: "@*"
-  bibliography_list_attributes:
-    reversed: "reversed"
   # Template-only fields, kept out of the copyable BibTeX
   bibtex_skip_fields: [abstract, month_numeric, file, selected, code, slides, video, poster, data]
 
