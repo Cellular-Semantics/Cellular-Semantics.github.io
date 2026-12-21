@@ -7,14 +7,31 @@ layout: page
 We use agentic AI and semantic technologies to support cell atlas annotation,
 interpretation and analysis.
 
-> **📣 News** — We are part of [*Uberon: Powering the Anatomical Renaissance*](/blog/os4science-uberon-grant/),
-> a 2026 [Open Source for Science Fund](https://os4science.org/) award to build
-> human-governed agentic curation for [Uberon](/team/projects/uberon/) and the
-> [Cell Ontology](/team/projects/cell-ontology/).
->
-> Earlier in November, the [Cell Ontology release of 13 November 2026](/blog/cl-release-2026-11/)
-> added 360 cell types — and for the first time a substantial share of the
-> editorial work was done by an [evidence-grounded curation agent](/team/projects/agentic-workflows/).
+<div class="callout" markdown="0">
+<p class="callout-title"><span class="callout-icon">&#128227;</span> Virtual Fly Brain wins £2.9M from Wellcome</p>
+<p>A <a href="https://informatics.ed.ac.uk/news/latest-news/virtual-fly-brain-set-to-expand-into-new-territory-with-comparative-brain-research">£2.9 million Wellcome award</a>
+will build the next generation of <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>,
+taking it beyond <em>Drosophila</em> into comparative brain research. Led by Professor
+Douglas Armstrong at the University of Edinburgh, with co-investigators at Edinburgh
+and the University of Cambridge. <strong>David Osumi-Sutherland is a co-investigator
+and will lead the project's agentic AI development</strong>, joining Edinburgh in 2027.</p>
+<p>The platform will bring together all major fruit fly connectomes and host the first
+brain connectome for <em>Aedes aegypti</em>, the mosquito that spreads dengue and Zika.
+It adds a natural-language assistant for querying the data in plain English and other
+languages, and a redesigned 3D interface. VFB today carries 19 connectomes and sees
+more than 60,000 sessions a month.</p>
+</div>
+
+<div class="callout" markdown="0">
+<p class="callout-title"><span class="callout-icon">&#128227;</span> Recent news</p>
+<p>We are part of <a href="/blog/os4science-uberon-grant/"><em>Uberon: Powering the Anatomical Renaissance</em></a>,
+a 2026 <a href="https://os4science.org/">Open Source for Science Fund</a> award to build
+human-governed agentic curation for <a href="/team/projects/uberon/">Uberon</a> and the
+<a href="/team/projects/cell-ontology/">Cell Ontology</a>.</p>
+<p>The <a href="/blog/cl-release-2026-11/">Cell Ontology release of 13 November 2026</a>
+added 360 cell types — and for the first time a substantial share of the editorial work
+was done by an <a href="/team/projects/agentic-workflows/">evidence-grounded curation agent</a>.</p>
+</div>
 
 Part of the Wellcome Sanger Institute's [Cellular Genomics Programme](https://www.sanger.ac.uk/programme/cellular-genomics/),
 the **Cellular Semantics** team builds ontologies, standards and AI-driven tools
