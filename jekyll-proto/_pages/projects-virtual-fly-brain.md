@@ -10,7 +10,7 @@ description: "Virtual Fly Brain — the Drosophila neuroscience knowledge platfo
 <figure class="page-hero" markdown="0">
 <img src="{{ '/images/projects/vfb-jrc2018unisex.jpg' | relative_url }}" alt="Depth-coloured volume rendering of the JRC2018Unisex adult Drosophila brain template, showing the central brain flanked by the two optic lobes" width="1200" height="560" loading="eager">
 <figcaption>
-The <a href="https://www.virtualflybrain.org/reports/VFB_00101567">JRC2018Unisex</a> averaged adult brain template — the common coordinate framework that everything in VFB is registered onto. Rendering by <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>; template from Bogovic <em>et al.</em> (2020).
+<a href="https://www.virtualflybrain.org/reports/VFB_00101567">JRC2018Unisex</a>, the Janelia 2018 unisex averaged adult brain template — the common coordinate framework that everything in VFB is registered onto — with all brain domains painted and shown as a colour-depth MIP. Template and domains are Janelia standards; the <a href="https://github.com/VirtualFlyBrain/DrosAdultBRAINdomains">adult brain domains</a> are CC BY 4.0. Served by <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>.
 </figcaption>
 </figure>
 
