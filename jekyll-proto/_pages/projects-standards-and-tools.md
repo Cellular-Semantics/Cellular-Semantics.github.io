@@ -32,6 +32,6 @@ A Python library and CLI that annotates [MapMyCells](https://brain-map.org/bkp/a
 
 ### OBASK (Ontology Based Application Starter Kit)
 
-A framework for rapidly building ontology-driven websites and knowledge portals: it ingests ontologies and linked data and stands up faceted search, term pages and a queryable graph. OBASK underpins [Virtual Fly Brain](https://virtualflybrain.org/), the Allen [Cell Type Knowledge Explorer](https://knowledge.brain-map.org/celltypes), and ontology search on the [Cell Annotation Platform](https://celltype.info/).
+A framework for rapidly building ontology-driven websites and knowledge portals: it ingests ontologies and linked data and stands up faceted search, term pages and a queryable graph. OBASK underpins [Virtual Fly Brain](/team/projects/virtual-fly-brain/), the Allen [Cell Type Knowledge Explorer](https://knowledge.brain-map.org/celltypes), and ontology search on the [Cell Annotation Platform](https://celltype.info/).
 
 **Status:** Released. [Documentation](https://obasktools.github.io/obask/)

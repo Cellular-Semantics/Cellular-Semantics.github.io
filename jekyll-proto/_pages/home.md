@@ -10,7 +10,7 @@ interpretation and analysis.
 <div class="callout" markdown="0">
 <p class="callout-title"><span class="callout-icon">&#128227;</span> Virtual Fly Brain wins £2.9M from Wellcome</p>
 <p>A <a href="https://informatics.ed.ac.uk/news/latest-news/virtual-fly-brain-set-to-expand-into-new-territory-with-comparative-brain-research">£2.9 million Wellcome award</a>
-will build the next generation of <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>,
+will build the next generation of <a href="/team/projects/virtual-fly-brain/">Virtual Fly Brain</a>,
 taking it beyond <em>Drosophila</em> into comparative brain research. Led by Professor
 Douglas Armstrong at the University of Edinburgh, with co-investigators at Edinburgh
 and the University of Cambridge. The grant begins on 1 April 2027.

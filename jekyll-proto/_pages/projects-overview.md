@@ -16,6 +16,10 @@ Our work spans open community standards, data-driven taxonomies, and a growing s
 - [**Uberon**](/team/projects/uberon/) — the cross-species anatomy ontology, to which we are major contributors.
 - [**Brain atlas ontologies**](/team/projects/brain-atlas-ontologies/) — the Allen Institute brain atlas parcellations (MBA, DMBA, HBA, DHBA, PBA) as OBO ontologies mapped to Uberon, plus HOMBA, which harmonises mammalian brain anatomy across them.
 
+## Platforms
+
+- [**Virtual Fly Brain**](/team/projects/virtual-fly-brain/) — the *Drosophila* neuroscience knowledge platform, built on our anatomy ontology and OBASK, and expanding into comparative brain research under a 2026 Wellcome award.
+
 ## Taxonomies
 
 - [**Cell-type taxonomies**](/team/projects/taxonomies/) — data-driven taxonomies of mammalian brain cell types (Whole Mouse Brain v1 & v2, primate basal ganglia) built with the BRAIN Initiative Cell Census Network (BICAN).
