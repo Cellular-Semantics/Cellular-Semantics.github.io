@@ -1,0 +1,135 @@
+// =============================================================
+// Figures, workflow diagrams, and local fixes
+// =============================================================
+
+// Local fix: upstream hides .fade-in-section at opacity 0 and reveals it via
+// an IntersectionObserver with threshold 0.1. That threshold is the ratio of
+// the intersecting area to the TARGET's own box, so on a section taller than
+// 10x the viewport (the publications page is ~16,500px) it can never be met
+// and the section stays invisible forever. Disable the animation outright.
+.fade-in-section,
+.fade-in-section.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.section-lede {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 62ch;
+  margin-bottom: 1.75rem;
+}
+
+.figure-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.fig-card {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md, 8px);
+  overflow: hidden;
+  background: var(--bg-secondary, transparent);
+
+  img { display: block; width: 100%; height: auto; }
+}
+
+.figure-note {
+  padding: 0.9rem 1.1rem 0.2rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+// Ontology/atlas links under a figure: CL term, ABC Atlas, cell set label.
+.fig-links {
+  padding: 0 1.1rem 1rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+
+  a { font-weight: 600; }
+  .sep { margin: 0 0.5em; opacity: 0.5; }
+  .term-label { margin-left: 0.6em; font-style: italic; opacity: 0.8; }
+}
+
+.project-logo {
+  max-width: 180px;
+  height: auto;
+  float: right;
+  margin: 0 0 1rem 1.5rem;
+}
+
+// -------------------------------------------------------------
+// Workflow schematic (evidencell: how a mapping gets made)
+// -------------------------------------------------------------
+.workflow {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md, 8px);
+  padding: 1.5rem;
+  margin: 2rem 0;
+}
+
+.wf-stages {
+  counter-reset: wf;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  > li {
+    counter-increment: wf;
+    position: relative;
+    padding: 0.6rem 0 0.6rem 2.6rem;
+    border-bottom: 1px solid var(--border-color);
+
+    &:last-child { border-bottom: 0; }
+
+    &::before {
+      content: counter(wf);
+      position: absolute;
+      left: 0;
+      top: 0.55rem;
+      width: 1.75rem;
+      height: 1.75rem;
+      line-height: 1.75rem;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+  }
+}
+
+// The check that has to pass before a stage's output is accepted.
+.wf-gate {
+  display: inline-block;
+  margin-left: 0.6em;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius-full, 999px);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  color: var(--accent);
+}
+
+.wf-band {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-light);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.wf-foot {
+  margin: 0.9rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
