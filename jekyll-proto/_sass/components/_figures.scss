@@ -133,3 +133,18 @@
   font-weight: 600;
   color: var(--text-secondary);
 }
+
+// Role line under a team member's name (the template has no equivalent).
+.team-role {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+// Text link row used on the PI card and under team cards.
+.team-links {
+  font-size: 0.85rem;
+
+  .sep { margin: 0 0.5em; opacity: 0.5; }
+}

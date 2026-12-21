@@ -6,13 +6,16 @@ layout: page
 
 {% assign pi = site.data.pi[0] %}
 
-## {{ pi.name }} — {{ pi.role }}
-
-{{ pi.bio }}
-
+<div class="pi-card" markdown="0">
+{% if pi.photo %}<img src="{{ pi.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ pi.name }}" width="160" height="160">{% endif %}
+<div>
+<h2 class="pi-name">{{ pi.name }} — {{ pi.role }}</h2>
+<p>{{ pi.bio }}</p>
 <p class="team-links">
 <a href="{{ pi.orcid }}">ORCID</a><span class="sep">&middot;</span><a href="{{ pi.website }}">Sanger profile</a><span class="sep">&middot;</span><a href="{{ pi.linkedin }}">LinkedIn</a>
 </p>
+</div>
+</div>
 
 ## The team
 
