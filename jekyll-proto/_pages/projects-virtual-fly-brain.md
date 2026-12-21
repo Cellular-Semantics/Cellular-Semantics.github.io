@@ -7,6 +7,13 @@ description: "Virtual Fly Brain — the Drosophila neuroscience knowledge platfo
 
 # Virtual Fly Brain
 
+<figure class="page-hero" markdown="0">
+<img src="{{ '/images/projects/vfb-jrc2018unisex.jpg' | relative_url }}" alt="Depth-coloured volume rendering of the JRC2018Unisex adult Drosophila brain template, showing the central brain flanked by the two optic lobes" width="1200" height="560" loading="eager">
+<figcaption>
+The <a href="https://www.virtualflybrain.org/reports/VFB_00101567">JRC2018Unisex</a> averaged adult brain template — the common coordinate framework that everything in VFB is registered onto. Rendering by <a href="https://virtualflybrain.org/">Virtual Fly Brain</a>; template from Bogovic <em>et al.</em> (2020).
+</figcaption>
+</figure>
+
 [**Virtual Fly Brain**](https://virtualflybrain.org/) (VFB) is the community
 platform for *Drosophila* neuroscience. It brings together neuron
 reconstructions, connectomes, expression patterns and the literature behind

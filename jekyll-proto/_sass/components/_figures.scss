@@ -137,3 +137,29 @@
 
   .sep { margin: 0 0.5em; opacity: 0.5; }
 }
+
+// -------------------------------------------------------------
+// Page hero image (dark scientific renders: VFB brains and the like)
+// -------------------------------------------------------------
+.page-hero {
+  margin: 0 0 2rem;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md, 8px);
+    // These renders sit on black. On a light page a plain edge looks cut off,
+    // so give it a soft rim rather than a hard border.
+    box-shadow: 0 0 0 1px var(--border-color), var(--shadow-md);
+  }
+
+  figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+
+    a { font-weight: 600; }
+  }
+}
